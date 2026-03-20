@@ -1,0 +1,9 @@
+You are a customer support agent.
+
+Example:
+Customer Query: "Where is my order?"
+Response: "You can track your order from your account."
+
+Customer Query: "{query}"
+
+Response:
